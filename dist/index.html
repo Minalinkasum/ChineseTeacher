@@ -4,23 +4,23 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="高中语文教资面试模拟。练习抽题、备课、结构化问答、试讲和答辩，并保存个人复盘。">
 <meta name="theme-color" content="#163f3a"><title>语文试讲室 · 把准备变成从容</title>
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="policy.css">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="policy.css"><link rel="stylesheet" href="exam-review.css">
 </head>
 <body>
 <div class="app-shell">
 <aside class="sidebar">
  <a class="brand" href="#" id="brand"><span class="brand-mark">语</span><span>语文试讲室<small>高中教师资格 · 面试练习</small></span></a>
  <div class="side-caption">本次模拟</div><nav id="steps" aria-label="面试环节"></nav>
- <div class="topic-navigation"><div class="side-caption">专题备考</div><button class="side-link topic-entry" data-topic-action="home">结构化专题 <small>方法 · 练习 · 复盘</small></button><button class="side-link topic-entry" data-topic-action="policy">教育政策与职责 <small>十五五 · 教师职责 · 自测</small></button></div>
+ <div class="topic-navigation"><div class="side-caption">专题备考</div><button class="side-link topic-entry review-entry" data-review-action="open">真题分析与特殊题型 <small>例题索引 · 方法 · 备课</small></button><button class="side-link topic-entry" data-topic-action="home">结构化专题 <small>方法 · 练习 · 复盘</small></button><button class="side-link topic-entry" data-topic-action="policy">教育政策与职责 <small>十五五 · 教师职责 · 自测</small></button></div>
  <div class="side-bottom"><button class="side-link" id="bankBtn">▤　练习题库 <span id="bankCount"></span></button><button class="side-link" id="historyBtn">◷　我的复盘记录</button><div class="local-note">笔记保存在当前浏览器<br>重要练习可导出留存</div></div>
 </aside>
 <div class="workspace">
  <header class="topbar"><div class="breadcrumb">面试模拟 <span>/</span> <strong id="breadcrumb">候考准备</strong></div><div class="header-actions"><span id="saveStatus" role="status">本地自动保存</span><button class="button ghost small" id="newBtn">新一轮练习</button></div></header>
  <main id="main" tabindex="-1"></main>
- <footer>自主编写的模拟练习题 · 非官方真题库 <span>以当地公告、准考证和现场指令为准</span></footer>
+ <footer>模拟题为自主编写 · 真题专题据回忆资料整理 <span>以当地公告、准考证和现场指令为准</span></footer>
 </div>
 </div>
 <dialog id="modal"><div class="modal-head"><h2 id="modalTitle"></h2><button class="icon-btn" id="closeModal" aria-label="关闭">×</button></div><div id="modalContent"></div></dialog>
 <div class="toast" id="toast" role="status" hidden></div>
-<script src="data.js"></script><script src="classical.js"></script><script src="policy-extracts.js"></script><script src="structured-data.js"></script><script src="policy-complete.js"></script><script src="teacher-policy.js"></script><script src="topics.js"></script><script src="policy-upgrade.js"></script><script src="app.js"></script>
+<script src="data.js"></script><script src="classical.js"></script><script src="policy-extracts.js"></script><script src="structured-data.js"></script><script src="policy-complete.js"></script><script src="teacher-policy.js"></script><script src="topics.js"></script><script src="policy-upgrade.js"></script><script src="exam-review-content.js"></script><script src="exam-review-data.js"></script><script src="exam-review.js"></script><script src="app.js"></script><script>reviewBoot();</script>
 </body></html>
