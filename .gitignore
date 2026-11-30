@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+语文教资面试模拟.html

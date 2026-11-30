@@ -1,0 +1,14 @@
+{
+  "name": "yuwen-interview-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "高中语文教师资格面试模拟与结构化备考",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "check": "node scripts/check.cjs",
+    "build": "node scripts/build-offline.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

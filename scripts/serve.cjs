@@ -1,0 +1,4 @@
+const http=require('node:http'),fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'../dist'),port=Number(process.env.PORT||8080);
+const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webp':'image/webp'};
+http.createServer((req,res)=>{if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);return res.end();}let target;try{const name=decodeURIComponent(new URL(req.url,'http://localhost').pathname);target=path.resolve(root,'.'+(name==='/'?'/index.html':name));}catch{res.writeHead(400);return res.end();}if(target!==root&&!target.startsWith(root+path.sep)){res.writeHead(403);return res.end();}fs.readFile(target,(err,data)=>{if(err){res.writeHead(404);return res.end('Not found');}res.setHeader('Content-Type',(types[path.extname(target)]||'application/octet-stream')+'; charset=utf-8');res.end(req.method==='HEAD'?undefined:data);});}).listen(port,'127.0.0.1',()=>console.log('语文试讲室：http://127.0.0.1:'+port));
